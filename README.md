@@ -8,6 +8,8 @@
 
 Built for the **Business Intelligence & Analytics (BIA-1) booth** at the Data Management and Governance Projects Exhibition (Department of Data Science, Umm Al-Qura University, November 2026). The booth was based on the BI & Analytics domain of SDAIA's National Data Index (NDI).
 
+> Team project. The game was built by a teammate on our BIA-1 team, and I host it here. My own contribution was the [interactive event invitation](https://github.com/EbdaaBtawi/bia-invitation).
+
 ## How it works
 1. **Read the scenario.** Each round opens with a short business situation and a line chart that stops partway through.
 2. **Predict.** Drag the end of the line to where you think the trend will go, before the timer runs out.
